@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  /* Base */
+  --background: #ffffff;
+  --foreground: #1f2937; /* slate-800 */
+
+  /* Muted text + lines */
+  --muted: #6b7280; /* gray-500 */
+  --line: rgba(17, 24, 39, 0.08);
+
+  /* Surfaces */
+  --card: #f6f1e6; /* warm beige like mockup */
+  --card-2: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  /* Accents */
+  --pill-bg: #e7eddc; /* soft sage */
+  --pill-text: #1f2937;
+  --link: #1f6f5b; /* muted green */
+}
+
+/* keep your theme inline mappings */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* IMPORTANT: remove the dark-mode override so the site stays light */
+/* @media (prefers-color-scheme: dark) { ... } */
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* nice defaults */
+a {
+  color: var(--link);
+}
+
+hr {
+  border-color: var(--line);
+}
+
